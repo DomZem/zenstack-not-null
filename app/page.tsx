@@ -1,11 +1,11 @@
 import { db } from '@/db';
 
-async function getPosts() {
+async function getPublishedPosts() {
 	const posts = await db.post.findMany({
 		where: {
-			// published_at: {
-			// 	not: null,
-			// },
+			published_at: {
+				not: null,
+			},
 		},
 	});
 
@@ -13,13 +13,13 @@ async function getPosts() {
 }
 
 export default async function Home() {
-	const posts = await getPosts();
+	const publishedPosts = await getPublishedPosts();
 
-	console.log('posts', posts);
+	console.log('publishedPosts', publishedPosts);
 
 	return (
 		<div>
-			{posts.map((post) => (
+			{publishedPosts.map((post) => (
 				<div key={post.id}>
 					<h2>{post.title}</h2>
 					<p>{post.content}</p>
