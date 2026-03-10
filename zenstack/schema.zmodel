@@ -1,0 +1,29 @@
+// This is a sample model to get you started.
+
+/// A sample data source using local sqlite db.
+datasource db {
+    provider = 'postgresql'
+    url      = env("DATABASE_URL")
+}
+
+/// User model
+model User {
+    id    String @id @default(cuid())
+    email String @unique @email @length(6, 32)
+    posts Post[]
+}
+
+/// Post model
+model Post {
+    id           String    @id @default(cuid())
+    createdAt    DateTime  @default(now())
+    updatedAt    DateTime  @updatedAt
+
+    title        String
+    content      String
+
+    published_at DateTime? @db.Timestamptz()
+
+    author       User      @relation(fields: [authorId], references: [id], onDelete: Cascade)
+    authorId     String
+}
