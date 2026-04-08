@@ -9,11 +9,11 @@ importers:
   .:
     dependencies:
       '@zenstackhq/orm':
-        specifier: ^3.4.5
-        version: 3.4.5(pg@8.20.0)(zod@4.3.6)
+        specifier: ^3.5.6
+        version: 3.5.6(pg@8.20.0)(zod@4.3.6)
       '@zenstackhq/schema':
-        specifier: ^3.4.5
-        version: 3.4.5
+        specifier: ^3.5.6
+        version: 3.5.6
       next:
         specifier: 16.1.6
         version: 16.1.6(@babel/core@7.29.0)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
@@ -27,6 +27,9 @@ importers:
         specifier: 19.2.3
         version: 19.2.3(react@19.2.3)
     devDependencies:
+      '@faker-js/faker':
+        specifier: ^10.4.0
+        version: 10.4.0
       '@tailwindcss/postcss':
         specifier: ^4
         version: 4.2.1
@@ -43,8 +46,8 @@ importers:
         specifier: ^19
         version: 19.2.3(@types/react@19.2.14)
       '@zenstackhq/cli':
-        specifier: ^3.4.5
-        version: 3.4.5(next@16.1.6(@babel/core@7.29.0)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(pg@8.20.0)(typescript@5.9.3)
+        specifier: ^3.5.6
+        version: 3.5.6(next@16.1.6(@babel/core@7.29.0)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(pg@8.20.0)(typescript@5.9.3)
       eslint:
         specifier: ^9
         version: 9.39.4(jiti@2.6.1)
@@ -351,6 +354,10 @@ packages:
   '@eslint/plugin-kit@0.4.1':
     resolution: {integrity: sha512-43/qtrDUokr7LJqoF2c3+RInu/t4zfrpYdoSDfYyhg52rwLV6TnOvdG4fXm7IkSB3wErkcmJS9iEhjVtOSEjjA==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
+
+  '@faker-js/faker@10.4.0':
+    resolution: {integrity: sha512-sDBWI3yLy8EcDzgobvJTWq1MJYzAkQdpjXuPukga9wXonhpMRvd1Izuo2Qgwey2OiEoRIBr35RMU9HJRoOHzpw==}
+    engines: {node: ^20.19.0 || ^22.13.0 || ^23.5.0 || >=24.0.0, npm: '>=10'}
 
   '@humanfs/core@0.19.1':
     resolution: {integrity: sha512-5DyQ4+1JEUzejeK1JGICcideyfUbGixgS9jNgex5nqkW+cY7WZhxBigmieN5Qnw9ZosSNVC9KQKyb+GUaGyKUA==}
@@ -903,8 +910,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@zenstackhq/cli@3.4.5':
-    resolution: {integrity: sha512-TjD0Saa91LaN7TlollYrdXeA13ERQ5QImk+uewcZ9agta6/c0M676/VDYdeejBkdtkjvs5jBI1X5XZ+CVl5z3A==}
+  '@zenstackhq/cli@3.5.6':
+    resolution: {integrity: sha512-UCBjczIz5FW0Uhr+UekGAgNoiZSkhLx+GcmW3ZyfcZu398Dkv+zeynMyS6jyoVo1QisD6ofmxZM9owQ/aJpFtQ==}
     engines: {node: '>=20'}
     hasBin: true
     peerDependencies:
@@ -919,14 +926,14 @@ packages:
       pg:
         optional: true
 
-  '@zenstackhq/common-helpers@3.4.5':
-    resolution: {integrity: sha512-C6ned0rb5zwKxRZKdcxdxvZy+2cWAAF7gBYFrRjXSRySMBPJ7WS60+wUTQP6EyQG6vd8QCbU6o8t7tUdxxoZmQ==}
+  '@zenstackhq/common-helpers@3.5.6':
+    resolution: {integrity: sha512-yh380RGsTq7g6pYjKIwAcKYtY7MdEzr8afzrnr2BfkTH90ETOvSIqLppNxWHTL2b8bnKsfHssHwxQ50z0tfjyg==}
 
-  '@zenstackhq/language@3.4.5':
-    resolution: {integrity: sha512-hvlrm2yZv108kSfz4ZMu5LHXgb4mOcN9pz/yVEWe9Y8QsVFijnSKLGvGNosqIKG32mLEiyh4R1QI+0VTCkA7Iw==}
+  '@zenstackhq/language@3.5.6':
+    resolution: {integrity: sha512-AZpx+24UjWmxUT7AzcFrIj2DE5wEHavn4hvzPDwAbWTEv8YDr5f7FObtYURxtdo0VbWXH9WEx6PcBw2sTQke3g==}
 
-  '@zenstackhq/orm@3.4.5':
-    resolution: {integrity: sha512-b/GDWqpUvunXl9CEA/YVVkdZ94lnGrxhKdJF42A3FlBisqrDs1IekEURW8dEcjgH/ViZh2N/4+hCUw4RplHx7g==}
+  '@zenstackhq/orm@3.5.6':
+    resolution: {integrity: sha512-wET+2QsbXt9C+HSLss60b1SoSBD433MgF9A1rlpASlVvMfndhRoQwzx0GA3x1zxI/NWRxSvYYoZBVMnteNYa3A==}
     peerDependencies:
       better-sqlite3: ^12.5.0
       mysql2: ^3.16.1
@@ -943,14 +950,14 @@ packages:
       sql.js:
         optional: true
 
-  '@zenstackhq/schema@3.4.5':
-    resolution: {integrity: sha512-/rHBaIK9wWauPoHHyUFhSlFYqseAUz/UQoKa0Kd6aJzjNVolbgWfXoL/Y5/U8nmWO7h+GH+jYwAsyo5QCUS3LQ==}
+  '@zenstackhq/schema@3.5.6':
+    resolution: {integrity: sha512-dew4oIJZ620A01h2J4Y2VmTyf4+uhM/IOtSlfkGLTrki3/yL79+p3DuKbXB5/Dr6w9FI/6lscxCe9Rwk+XoEug==}
 
-  '@zenstackhq/sdk@3.4.5':
-    resolution: {integrity: sha512-dJ+61XMZgCUw50556Ii6uU5YEHXIcoEcE+IS2WMGxd9jHCgtoPKBkzeGSlPF3YdxlhKKmYc6kRY+GE8hS7ldmQ==}
+  '@zenstackhq/sdk@3.5.6':
+    resolution: {integrity: sha512-+vAeTWDn5FHGLw5R0vypOHUqhsmkrjlaFD0NjA0DAxLSadmMYD+dOBRZsUwvYphvG/kwJunIPm/jDoP54AFINw==}
 
-  '@zenstackhq/server@3.4.5':
-    resolution: {integrity: sha512-45X32mcMY7+IzWQ2GhDnuS1VrjjWHIb4zXOwupUkqGvyH5aVVi7HU9ZPTpkIynrK4c/znyDldWy94An40T7g8g==}
+  '@zenstackhq/server@3.5.6':
+    resolution: {integrity: sha512-1LHr2hpJvAHT+QgW2EYipqqDkgNBuCMyjogtiVpXwewrQfHbDXI0vKXzYijIRc/lSvW0B4fBwQdInpQ6Z3Dy+w==}
     peerDependencies:
       '@sveltejs/kit': ^2.0.0
       elysia: ^1.3.0
@@ -979,8 +986,8 @@ packages:
       nuxt:
         optional: true
 
-  '@zenstackhq/zod@3.4.5':
-    resolution: {integrity: sha512-y6XZiUVabQyYzKuAS8JBtKnjveoCtsl4NoH5hL9HAfOZBiQ3bjeVEMG5tC+eBpswYISnsbrroo+X+/O8or9Udg==}
+  '@zenstackhq/zod@3.5.6':
+    resolution: {integrity: sha512-jDlaNeioU/zIeJxR6QJ49vNe6TWx6mSy4T5E1Fh9y0FmJ0Q4SjFZNlfGTu9lb2ljFGB43Sy9nMhWzSv8Ucu7FA==}
     peerDependencies:
       zod: ^4.0.0
 
@@ -2230,6 +2237,9 @@ packages:
     resolution: {integrity: sha512-kbpaSSGJTWdAY5KPVeMOKXSrPtr8C8C7wodJbcsd51jRnmD+GZu8Y0VoU6Dm5Z4vWr0Ig/1NKuWRKf7j5aaYSg==}
     engines: {node: '>=6'}
 
+  openapi-types@12.1.3:
+    resolution: {integrity: sha512-N4YtSYJqghVu4iek2ZUvcN/0aqH1kRDuNqzcycDxhOUpg7GdvLa2F3DgS6yBNhInhv2r/6I0Flkn7CqL8+nIcw==}
+
   optionator@0.9.4:
     resolution: {integrity: sha512-6IpQ7mKUxRcZNLIObR0hz7lxsapSSIYNZJwXPGeF0mTVqGKFIXj1DQcMoT22S3ROcLyY/rz0PWaWZ9ayWmad9g==}
     engines: {node: '>= 0.8.0'}
@@ -3141,6 +3151,8 @@ snapshots:
       '@eslint/core': 0.17.0
       levn: 0.4.1
 
+  '@faker-js/faker@10.4.0': {}
+
   '@humanfs/core@0.19.1': {}
 
   '@humanfs/node@0.16.7':
@@ -3615,14 +3627,14 @@ snapshots:
   '@unrs/resolver-binding-win32-x64-msvc@1.11.1':
     optional: true
 
-  '@zenstackhq/cli@3.4.5(next@16.1.6(@babel/core@7.29.0)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(pg@8.20.0)(typescript@5.9.3)':
+  '@zenstackhq/cli@3.5.6(next@16.1.6(@babel/core@7.29.0)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(pg@8.20.0)(typescript@5.9.3)':
     dependencies:
-      '@zenstackhq/common-helpers': 3.4.5
-      '@zenstackhq/language': 3.4.5
-      '@zenstackhq/orm': 3.4.5(pg@8.20.0)(zod@4.3.6)
-      '@zenstackhq/schema': 3.4.5
-      '@zenstackhq/sdk': 3.4.5
-      '@zenstackhq/server': 3.4.5(express@5.2.1)(next@16.1.6(@babel/core@7.29.0)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(pg@8.20.0)(zod@4.3.6)
+      '@zenstackhq/common-helpers': 3.5.6
+      '@zenstackhq/language': 3.5.6
+      '@zenstackhq/orm': 3.5.6(pg@8.20.0)(zod@4.3.6)
+      '@zenstackhq/schema': 3.5.6
+      '@zenstackhq/sdk': 3.5.6
+      '@zenstackhq/server': 3.5.6(express@5.2.1)(next@16.1.6(@babel/core@7.29.0)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(pg@8.20.0)(zod@4.3.6)
       chokidar: 5.0.0
       colors: 1.4.0
       commander: 8.3.0
@@ -3655,22 +3667,22 @@ snapshots:
       - supports-color
       - typescript
 
-  '@zenstackhq/common-helpers@3.4.5': {}
+  '@zenstackhq/common-helpers@3.5.6': {}
 
-  '@zenstackhq/language@3.4.5':
+  '@zenstackhq/language@3.5.6':
     dependencies:
-      '@zenstackhq/common-helpers': 3.4.5
+      '@zenstackhq/common-helpers': 3.5.6
       langium: 3.5.0
       pluralize: 8.0.0
       ts-pattern: 5.9.0
       vscode-languageserver: 9.0.1
 
-  '@zenstackhq/orm@3.4.5(pg@8.20.0)(zod@4.3.6)':
+  '@zenstackhq/orm@3.5.6(pg@8.20.0)(zod@4.3.6)':
     dependencies:
       '@paralleldrive/cuid2': 2.3.1
-      '@zenstackhq/common-helpers': 3.4.5
-      '@zenstackhq/schema': 3.4.5
-      '@zenstackhq/zod': 3.4.5(zod@4.3.6)
+      '@zenstackhq/common-helpers': 3.5.6
+      '@zenstackhq/schema': 3.5.6
+      '@zenstackhq/zod': 3.5.6(zod@4.3.6)
       cuid: 3.0.0
       decimal.js: 10.6.0
       json-stable-stringify: 1.3.0
@@ -3686,23 +3698,24 @@ snapshots:
     optionalDependencies:
       pg: 8.20.0
 
-  '@zenstackhq/schema@3.4.5':
+  '@zenstackhq/schema@3.5.6':
     dependencies:
       decimal.js: 10.6.0
 
-  '@zenstackhq/sdk@3.4.5':
+  '@zenstackhq/sdk@3.5.6':
     dependencies:
-      '@zenstackhq/common-helpers': 3.4.5
-      '@zenstackhq/language': 3.4.5
+      '@zenstackhq/common-helpers': 3.5.6
+      '@zenstackhq/language': 3.5.6
       langium: 3.5.0
       ts-pattern: 5.9.0
       typescript: 5.9.3
 
-  '@zenstackhq/server@3.4.5(express@5.2.1)(next@16.1.6(@babel/core@7.29.0)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(pg@8.20.0)(zod@4.3.6)':
+  '@zenstackhq/server@3.5.6(express@5.2.1)(next@16.1.6(@babel/core@7.29.0)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(pg@8.20.0)(zod@4.3.6)':
     dependencies:
-      '@zenstackhq/common-helpers': 3.4.5
-      '@zenstackhq/orm': 3.4.5(pg@8.20.0)(zod@4.3.6)
+      '@zenstackhq/common-helpers': 3.5.6
+      '@zenstackhq/orm': 3.5.6(pg@8.20.0)(zod@4.3.6)
       decimal.js: 10.6.0
+      openapi-types: 12.1.3
       superjson: 2.2.6
       ts-japi: 1.12.1
       ts-pattern: 5.9.0
@@ -3718,9 +3731,9 @@ snapshots:
       - pg
       - sql.js
 
-  '@zenstackhq/zod@3.4.5(zod@4.3.6)':
+  '@zenstackhq/zod@3.5.6(zod@4.3.6)':
     dependencies:
-      '@zenstackhq/schema': 3.4.5
+      '@zenstackhq/schema': 3.5.6
       decimal.js: 10.6.0
       zod: 4.3.6
 
@@ -5163,6 +5176,8 @@ snapshots:
   onetime@5.1.2:
     dependencies:
       mimic-fn: 2.1.0
+
+  openapi-types@12.1.3: {}
 
   optionator@0.9.4:
     dependencies:
