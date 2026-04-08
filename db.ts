@@ -1,6 +1,6 @@
-import { ZenStackClient } from '@zenstackhq/orm';
+import { ZenStackClient, type ClientContract } from '@zenstackhq/orm';
 import { PostgresDialect } from '@zenstackhq/orm/dialects/postgres';
-import { schema } from './zenstack/schema';
+import { schema, type SchemaType } from './zenstack/schema';
 import { Pool } from 'pg';
 
 export const db = new ZenStackClient(schema, {
@@ -10,3 +10,5 @@ export const db = new ZenStackClient(schema, {
 		}),
 	}),
 });
+
+export type DbClient = ClientContract<SchemaType>;

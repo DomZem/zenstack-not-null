@@ -2,6 +2,8 @@ import { ZenStackClient } from '@zenstackhq/orm';
 import { PostgresDialect } from '@zenstackhq/orm/dialects/postgres';
 import { schema } from './schema';
 import { Pool } from 'pg';
+import { PostBuilder } from './builders/post.builder';
+import { faker } from '@faker-js/faker';
 
 console.log('process.env.DATABASE_URL', process.env.DATABASE_URL);
 
@@ -18,40 +20,54 @@ const db = new ZenStackClient(schema, {
 async function main() {
 	console.log('seeding db...');
 
+	// clearing
 	await db.post.deleteMany();
 	await db.user.deleteMany();
 
-	const createdUser = await db.user.create({
+	// seeding
+	const postBuilder = new PostBuilder({ db });
+
+	await db.user.create({
 		data: {
-			email: 'user@a.bc',
+			email: faker.internet.email(),
 		},
 	});
 
-	// await db.post.createMany({
-	// 	data: Array.from({ length: 20 }).map(() => {
-	// 		return {
-	// 			title: 'title',
-	// 			content: 'content',
-	// 			authorId: createdUser.id,
-	// 		};
-	// 	}),
-	// });
+	// build random post
+	const randomPost = await postBuilder.build();
+	console.log('random post', randomPost);
 
-	await db.post.createMany({
-		data: [
-			{
-				title: 'published',
-				content: 'content1',
-				authorId: createdUser.id,
-				published_at: new Date(),
-			},
-			{
-				title: 'not published',
-				content: 'content2',
-				authorId: createdUser.id,
-			},
-		],
+	const user = await db.user.create({
+		data: {
+			email: faker.internet.email(),
+		},
 	});
+
+	// build post with provided user
+	await postBuilder.build({
+		authorId: user.id,
+	});
+
+	// build post with provided content
+	const customPost = await postBuilder.build({
+		title: 'Custom title',
+		content: 'Custom content',
+	});
+	console.log('custom post', customPost);
+
+	// build published post
+	const publishedPost = await postBuilder.buildPublished({
+		title: 'Published title',
+		content: 'Published content',
+	});
+	console.log('published post', publishedPost);
+
+	// build published post but with null
+	const publishedPostWithNull = await postBuilder.buildPublished({
+		title: 'Published title with null',
+		published_at: null,
+	});
+	console.log('published post with null', publishedPostWithNull);
 
 	console.log('Database has been seeded 🌱');
 }
